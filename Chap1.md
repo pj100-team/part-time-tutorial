@@ -115,12 +115,15 @@ https://xtech.nikkei.com/atcl/learning/column/19/00014/
 ### Visual Studio Code
 
 使い慣れたエディタ・IDE があればそれをお使いいただいて結構ですが、Visual Studio Code が圧倒的に評価が高いのでおすすめです。
+
 [Visual Studio Code 公式ページ](https://code.visualstudio.com/)
 
 日本語化もしておきましょう。
+
 [VSCode (Visual Studio Code) を日本語化する](https://www.karelie.net/vscode-visual-studio-code-japanese/)
 
-記事を読む
+使い方に関する記事を読む
+
 [Visual Studio Code の使い方、基本の「キ」](https://www.atmarkit.co.jp/ait/articles/1507/10/news028.html)
 
 #### 便利なVisualStudeiCodeの拡張機能
