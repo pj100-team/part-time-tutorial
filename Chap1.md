@@ -115,12 +115,15 @@ https://xtech.nikkei.com/atcl/learning/column/19/00014/
 ### Visual Studio Code
 
 使い慣れたエディタ・IDE があればそれをお使いいただいて結構ですが、Visual Studio Code が圧倒的に評価が高いのでおすすめです。
+
 [Visual Studio Code 公式ページ](https://code.visualstudio.com/)
 
 日本語化もしておきましょう。
+
 [VSCode (Visual Studio Code) を日本語化する](https://www.karelie.net/vscode-visual-studio-code-japanese/)
 
-記事を読む
+使い方に関する記事を読む
+
 [Visual Studio Code の使い方、基本の「キ」](https://www.atmarkit.co.jp/ait/articles/1507/10/news028.html)
 
 #### 便利なVisualStudeiCodeの拡張機能
@@ -223,7 +226,7 @@ ssh -T git@github.com
 Hi (account名)! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-できない場合は、https://qiita.com/shizuma/items/2b2f873a0034839e47ceを参考にSSHで接続できるようにしましょう！
+できない場合は、<https://qiita.com/shizuma/items/2b2f873a0034839e47ce>を参考にSSHで接続できるようにしましょう！
 
 Q3. `github`で、[こちらの記事](https://docs.github.com/ja/get-started/quickstart/create-a-repo)を参考にしてリポジトリを作成しましょう。また、そのリポジトリに`README.md`を作成しましょう。
 
