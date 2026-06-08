@@ -234,7 +234,7 @@ Q4. `Visual Studio Code`から、適当なテキストファイルを作成し�
 
 Q1. 簡単な TODOList を作ってみましょう。[ここ](https://www.w3schools.com/howto/howto_js_todolist.asp)に記載されている通りで、JavaScript はまだやらなくても大丈夫です！見た目だけ再現できるようにしましょう！
 
-Q2. 開発者ツールを使用して、作成した TODO リストの padding や mergin が正しく設定されているかを確認しましょう。
+Q2. 開発者ツールを使用して、作成した TODO リストの padding や margin が正しく設定されているかを確認しましょう。
 
 ## 次の Chapter を始める前に
 
